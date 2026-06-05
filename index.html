@@ -4,14 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body dir="rtl">
+  <div class="page-inner">
 
   <!-- Header / Hero Section -->
   <header>
     <div>
       <img src="img/intel-header-logo.svg" alt="Intel Logo" />
+      <nav class="top-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#subscribe">Subscribe</a>
+      </nav>
+      <div class="accessibility-wrapper">
+        <div class="accessibility-menu" id="accessibilityMenu">
+          <button id="accessibilityButton" aria-haspopup="true" aria-expanded="false" aria-controls="accessibilityOptions">Accessibility ▾</button>
+          <ul id="accessibilityOptions" role="menu" hidden>
+            <li role="none"><button role="menuitemradio" data-hand="right" aria-checked="true">Right-handed view</button></li>
+            <li role="none"><button role="menuitemradio" data-hand="left" aria-checked="false">Left-handed view</button></li>
+          </ul>
+        </div>
+      </div>
       <!-- Main Heading -->
       <h1>
         Sustainability Through the Ages
@@ -32,7 +48,7 @@
     <div>
       <h2>1968</h2>
       <h3>Intel Founded</h3>
-      <img src="img/1.jpg" alt="Placeholder Image" />
+      <img src="img/1.jpg" alt="Illustration of Intel founding in 1968" />
       <p>
         Robert Noyce and Gordon Moore rename the newly formed company 
         NM Electronics to Intel Corporation, laying the foundation for 
@@ -44,7 +60,7 @@
     <div>
       <h2>1971</h2>
       <h3>First Microprocessor</h3>
-      <img src="img/2.jpg" alt="Placeholder Image" />
+      <img src="img/2.jpg" alt="Illustration of Intel's first 4004 microprocessor" />
       <p>
         Intel debuts the 4004, the world's first commercial microprocessor, 
         igniting the microprocessor revolution and propelling the future 
@@ -56,7 +72,7 @@
     <div>
       <h2>1978</h2>
       <h3>8086 Processor</h3>
-      <img src="img/3.jpg" alt="Placeholder Image" />
+      <img src="img/3.jpg" alt="Illustration of the Intel 8086 processor" />
       <p>
         Launch of the 8086 processor, establishing the x86 architecture 
         that drives countless PCs and servers in the modern era.
@@ -67,7 +83,7 @@
     <div>
       <h2>1985</h2>
       <h3>386 Processor</h3>
-      <img src="img/4.jpg" alt="Placeholder Image" />
+      <img src="img/4.jpg" alt="Illustration of the Intel 386 processor" />
       <p>
         Intel introduces the 386 processor with 32-bit architecture, 
         ushering in a new era of performance and multitasking for 
@@ -79,7 +95,7 @@
     <div>
       <h2>2006</h2>
       <h3>Peak GHG Emissions</h3>
-      <img src="https://placehold.co/250x100" alt="Placeholder Image" />
+      <img src="https://placehold.co/250x100" alt="Graphic representing Intel's peak greenhouse gas emissions" />
       <p>
         This year marks Intel's highest annual greenhouse gas emissions 
         for operations. Over subsequent years, Intel invests heavily in 
@@ -92,7 +108,7 @@
     <div>
       <h2>2020</h2>
       <h3>RISE Strategy</h3>
-      <img src="https://placehold.co/250x100" alt="Placeholder Image" />
+      <img src="https://placehold.co/250x100" alt="Graphic representing Intel's RISE sustainability strategy" />
       <p>
         Intel launches its RISE (Responsible, Inclusive, Sustainable, 
         Enabling) strategy and 2030 goals, aiming to drive industry-wide 
@@ -104,7 +120,7 @@
     <div>
       <h2>2022</h2>
       <h3>Net-Zero By 2040</h3>
-      <img src="https://placehold.co/250x100" alt="Placeholder Image" />
+      <img src="https://placehold.co/250x100" alt="Illustration of Intel's net-zero emissions commitment by 2040" />
       <p>
         Intel announces its commitment to achieve net-zero greenhouse 
         gas emissions (Scope 1 and 2) across its global operations 
@@ -116,7 +132,7 @@
     <div>
       <h2>2023</h2>
       <h3>Renewable Electricity</h3>
-      <img src="https://placehold.co/250x100" alt="Placeholder Image" />
+      <img src="https://placehold.co/250x100" alt="Illustration of Intel achieving 99% renewable electricity" />
       <p>
         The company achieves 99% renewable electricity usage worldwide, 
         helping to drastically lower carbon emissions and driving progress 
@@ -128,7 +144,7 @@
     <div>
       <h2>2024</h2>
       <h3>Sustainability Summit</h3>
-      <img src="https://placehold.co/250x100" alt="Placeholder Image" />
+      <img src="https://placehold.co/250x100" alt="Illustration of Intel's sustainability summit" />
       <p>
         Intel hosts its first Sustainability Summit, uniting suppliers, 
         government officials, and industry leaders to collaborate on 
@@ -138,54 +154,176 @@
   </section>
 
   <!-- 3-Column Content Section -->
-  <section>
-    <div>
-      
+  <section class="container my-5">
+    <div class="row g-4">
       <!-- Column 1 -->
-      <div>
-        <h2>RISE Strategy</h2>
-        <p>
-          Under its RISE (Responsible, Inclusive, Sustainable, Enabling) strategy, 
-          Intel sets ambitious 2030 goals, including driving industry-wide 
-          progress on climate action, water stewardship, and waste reduction.
-        </p>
-        <!-- Learn More Button -->
-        <a href="#">Learn More</a>
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="p-4 border rounded h-100">
+          <h2 class="h4">RISE Strategy</h2>
+          <p>
+            Under its RISE (Responsible, Inclusive, Sustainable, Enabling) strategy,
+            Intel sets ambitious 2030 goals, including driving industry-wide progress
+            on climate action, water stewardship, and waste reduction.
+          </p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
       </div>
 
       <!-- Column 2 -->
-      <div>
-        <h2>Commitment</h2>
-        <p>
-          In 2022, Intel pledged to achieve net-zero greenhouse gas emissions 
-          (Scope 1 and 2) by 2040. This commitment builds on decades of 
-          environmental initiatives and partnerships across the semiconductor 
-          industry.
-        </p>
-        <!-- Learn More Button -->
-        <a href="#">Learn More</a>
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="p-4 border rounded h-100">
+          <h2 class="h4">Commitment</h2>
+          <p>
+            In 2022, Intel pledged to achieve net-zero greenhouse gas emissions
+            (Scope 1 and 2) by 2040. This commitment builds on decades of environmental
+            initiatives and partnerships across the semiconductor industry.
+          </p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
       </div>
 
       <!-- Column 3 -->
-      <div>
-        <h2>Water &amp; Waste</h2>
-        <p>
-          Intel conserves billions of gallons of water annually and 
-          collaborates with local communities to restore watersheds.
-          Intel also upcycles and recycles materials to reduce waste and 
-          advance a circular economy.
-        </p>
-        <!-- Learn More Button -->
-        <a href="#">Learn More</a>
+      <div class="col-12 col-md-6 col-xl-4">
+        <div class="p-4 border rounded h-100">
+          <h2 class="h4">Water &amp; Waste</h2>
+          <p>
+            Intel conserves billions of gallons of water annually and collaborates
+            with local communities to restore watersheds. Intel also upcycles and
+            recycles materials to reduce waste and advance a circular economy.
+          </p>
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
       </div>
-
     </div>
   </section>
 
   <!-- Subscription Form -->
-  <section>
-    <h2>Subscribe to our Newsletter</h2>
-    <!-- Add form here -->
+  <section class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10 col-lg-8">
+        <div class="p-4 border rounded bg-light">
+          <h2 class="h3 mb-3">Subscribe to our Newsletter</h2>
+          <p class="mb-4">
+            Stay updated on Intel's sustainability progress, climate action, and
+            eco-innovation news.
+          </p>
+          <form>
+            <div class="mb-3">
+              <label for="subscriberName" class="form-label">Name</label>
+              <input type="text" class="form-control" id="subscriberName" placeholder="Your name" />
+            </div>
+            <div class="mb-3">
+              <label for="subscriberEmail" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="subscriberEmail" placeholder="name@example.com" />
+            </div>
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" value="" id="subscribeConsent" />
+              <label class="form-check-label" for="subscribeConsent">
+                I agree to receive Intel sustainability updates.
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
   </section>
+  <footer class="bg-light py-4">
+    <div class="container">
+      <p class="text-center mb-0">Privacy Policy | Terms of Service | Contact Us</p>
+    </div>
+  </footer>
+  </div>
+  <script>
+    (function () {
+      const rtlLanguages = new Set([
+        'ar', 'he', 'fa', 'ur', 'ug', 'ku', 'ps', 'dv', 'syr', 'yi'
+      ]);
+
+      function normalizeLang(lang) {
+        return (lang || '').toLowerCase().split(/[-_]/)[0];
+      }
+
+      function applyDirectionFromLang(lang) {
+        const primary = normalizeLang(lang);
+        const direction = rtlLanguages.has(primary) ? 'rtl' : 'ltr';
+        document.documentElement.lang = lang || document.documentElement.lang || 'en';
+        document.documentElement.dir = direction;
+        document.body.dir = direction;
+      }
+
+      function handleLangChange() {
+        applyDirectionFromLang(document.documentElement.lang || navigator.language || 'en');
+      }
+
+      const observer = new MutationObserver((mutations) => {
+        for (const mutation of mutations) {
+          if (mutation.type === 'attributes' && mutation.attributeName === 'lang') {
+            handleLangChange();
+            break;
+          }
+        }
+      });
+
+      observer.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+      document.addEventListener('DOMContentLoaded', handleLangChange);
+      handleLangChange();
+    })();
+  </script>
+  <script>
+    (function () {
+      const storageKey = 'preferredHandedness';
+      const btn = document.getElementById('accessibilityButton');
+      const menu = document.getElementById('accessibilityOptions');
+      const options = menu ? Array.from(menu.querySelectorAll('[role="menuitemradio"]')) : [];
+
+      function applyHand(hand) {
+        document.body.classList.remove('hand-left', 'hand-right');
+        if (hand === 'left') document.body.classList.add('hand-left');
+        else if (hand === 'right') document.body.classList.add('hand-right');
+        // update aria-checked states
+        options.forEach(o => o.setAttribute('aria-checked', o.dataset.hand === hand ? 'true' : 'false'));
+      }
+
+      function openMenu() {
+        menu.hidden = false;
+        btn.setAttribute('aria-expanded', 'true');
+        menu.querySelector('[role="menuitemradio"]').focus();
+      }
+
+      function closeMenu() {
+        menu.hidden = true;
+        btn.setAttribute('aria-expanded', 'false');
+        btn.focus();
+      }
+
+      if (!btn || !menu) return;
+
+      btn.addEventListener('click', () => (menu.hidden ? openMenu() : closeMenu()));
+      btn.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowDown' || e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openMenu(); }
+      });
+
+      menu.addEventListener('keydown', (e) => {
+        const idx = options.indexOf(document.activeElement);
+        if (e.key === 'ArrowDown') { e.preventDefault(); options[(idx + 1) % options.length].focus(); }
+        if (e.key === 'ArrowUp') { e.preventDefault(); options[(idx - 1 + options.length) % options.length].focus(); }
+        if (e.key === 'Escape') closeMenu();
+      });
+
+      options.forEach(opt => {
+        opt.addEventListener('click', () => {
+          const hand = opt.dataset.hand;
+          applyHand(hand);
+          localStorage.setItem(storageKey, hand);
+          closeMenu();
+        });
+      });
+
+      // apply saved preference on load
+      const saved = localStorage.getItem(storageKey);
+      if (saved === 'left' || saved === 'right') applyHand(saved);
+    })();
+  </script>
 </body>
 </html>
